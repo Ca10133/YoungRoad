@@ -1,0 +1,6 @@
+{
+  "name": "YoungRoad",
+  "description": "A plataforma de partilha de campervans e planeamento de road trips para a Geração Z e Millennials.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
